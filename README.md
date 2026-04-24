@@ -6,7 +6,7 @@ Classify images of dogs and cats using MobileNetV2 (transfer learning).
 Лю Вэй
 
 ## Dataset
-Kaggle: https://www.kaggle.com/c/dogs-vs-cats
+Kaggle: https://www.kaggle.com/competitions/dogs-vs-cats/data
 
 ## Run
 Open `dogs-vs-cats.ipynb` in Google Colab, upload dogs-vs-cats.zip, run all cells.
